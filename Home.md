@@ -12,5 +12,4 @@ Iki
 ##Required modifications
 DBB
 
-- Environment.Environment should implements vi51.framework.Environment (name should also change)
-- 
+`Environment.Environment should implements vi51.framework.Environment (name should also change)

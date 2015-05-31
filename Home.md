@@ -12,4 +12,5 @@ Iki
 ##Required modifications
 DBB
 
-`Environment.Environment should implements vi51.framework.Environment (name should also change)
+`The map of agentBody in the environment should use wave/body/AgentBody.java, not the AgentBody of the framework.
+The method getAgentBodyFor(UUID) should be implemented.
